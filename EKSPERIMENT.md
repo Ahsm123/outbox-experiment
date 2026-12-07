@@ -24,7 +24,7 @@ At teste tre hypoteser fra teorien:
 Crasher én gang pr. ordre, så hver ordre er én kørsel.
 
 ## Resultater
-Dato: 2026-12-05 · Git commit: – (intet git-repo endnu)
+Dato: 2026-12-05 · Git commit: [`f01f4ed`](https://github.com/Ahsm123/outbox-experiment/commit/f01f4ed)
 
 | Variant | Scenarie | N | Tabte events | Dobbelte reservationer | Lager (forventet / faktisk) | Seq OrderId |
 |---|---|---:|---:|---:|---|---|
